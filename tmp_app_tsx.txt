@@ -1,0 +1,357 @@
+﻿import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/App.tsx");import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== 'undefined' && self instanceof WorkerGlobalScope;
+
+let prevRefreshReg;
+let prevRefreshSig;
+
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react-swc can't detect preamble. Something is wrong."
+    );
+  }
+
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+
+import __vite__cjsImport2_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=e837fc55"; const _jsxDEV = __vite__cjsImport2_react_jsxDevRuntime["jsxDEV"];
+import { QueryClient, QueryClientProvider } from "/node_modules/.vite/deps/@tanstack_react-query.js?v=e837fc55";
+import { BrowserRouter, Route, Routes } from "/node_modules/.vite/deps/react-router-dom.js?v=e837fc55";
+import { Toaster as Sonner } from "/src/components/ui/sonner.tsx";
+import { Toaster } from "/src/components/ui/toaster.tsx";
+import { TooltipProvider } from "/src/components/ui/tooltip.tsx";
+import { CartProvider } from "/src/context/CartContext.tsx";
+import { WishlistProvider } from "/src/context/WishlistContext.tsx";
+import Navbar from "/src/components/Navbar.tsx";
+import Footer from "/src/components/Footer.tsx";
+import CartDrawer from "/src/components/CartDrawer.tsx";
+import Index from "/src/pages/Index.tsx";
+import Shop from "/src/pages/Shop.tsx";
+import ProductDetail from "/src/pages/ProductDetail.tsx";
+import About from "/src/pages/About.tsx";
+import Reviews from "/src/pages/Reviews.tsx";
+import Contact from "/src/pages/Contact.tsx";
+import Checkout from "/src/pages/Checkout.tsx";
+import Wishlist from "/src/pages/Wishlist.tsx";
+import Auth from "/src/pages/Auth.tsx";
+import Profile from "/src/pages/Profile.tsx";
+import Admin from "/src/pages/Admin.tsx";
+import AdminSetup from "/src/pages/AdminSetup.tsx";
+import PrivacyPolicy from "/src/pages/PrivacyPolicy.tsx";
+import Terms from "/src/pages/Terms.tsx";
+import ShippingPolicy from "/src/pages/ShippingPolicy.tsx";
+import Returns from "/src/pages/Returns.tsx";
+import SizeFit from "/src/pages/SizeFit.tsx";
+import NotFound from "/src/pages/NotFound.tsx";
+const queryClient = new QueryClient();
+const App = ()=>/*#__PURE__*/ _jsxDEV(QueryClientProvider, {
+        client: queryClient,
+        children: /*#__PURE__*/ _jsxDEV(TooltipProvider, {
+            children: [
+                /*#__PURE__*/ _jsxDEV(Toaster, {}, void 0, false, {
+                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                    lineNumber: 35,
+                    columnNumber: 7
+                }, this),
+                /*#__PURE__*/ _jsxDEV(Sonner, {}, void 0, false, {
+                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                    lineNumber: 36,
+                    columnNumber: 7
+                }, this),
+                /*#__PURE__*/ _jsxDEV(BrowserRouter, {
+                    children: /*#__PURE__*/ _jsxDEV(CartProvider, {
+                        children: /*#__PURE__*/ _jsxDEV(WishlistProvider, {
+                            children: [
+                                /*#__PURE__*/ _jsxDEV(Navbar, {}, void 0, false, {
+                                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                    lineNumber: 40,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ _jsxDEV(CartDrawer, {}, void 0, false, {
+                                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                    lineNumber: 41,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ _jsxDEV(Routes, {
+                                    children: [
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/",
+                                            element: /*#__PURE__*/ _jsxDEV(Index, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 43,
+                                                columnNumber: 40
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 43,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/shop",
+                                            element: /*#__PURE__*/ _jsxDEV(Shop, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 44,
+                                                columnNumber: 44
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 44,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/product/:id",
+                                            element: /*#__PURE__*/ _jsxDEV(ProductDetail, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 45,
+                                                columnNumber: 51
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 45,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/about",
+                                            element: /*#__PURE__*/ _jsxDEV(About, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 46,
+                                                columnNumber: 45
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 46,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/reviews",
+                                            element: /*#__PURE__*/ _jsxDEV(Reviews, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 47,
+                                                columnNumber: 47
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 47,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/contact",
+                                            element: /*#__PURE__*/ _jsxDEV(Contact, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 48,
+                                                columnNumber: 47
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 48,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/checkout",
+                                            element: /*#__PURE__*/ _jsxDEV(Checkout, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 49,
+                                                columnNumber: 48
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 49,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/wishlist",
+                                            element: /*#__PURE__*/ _jsxDEV(Wishlist, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 50,
+                                                columnNumber: 48
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 50,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/auth",
+                                            element: /*#__PURE__*/ _jsxDEV(Auth, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 51,
+                                                columnNumber: 44
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 51,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/profile",
+                                            element: /*#__PURE__*/ _jsxDEV(Profile, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 52,
+                                                columnNumber: 47
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 52,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/admin",
+                                            element: /*#__PURE__*/ _jsxDEV(Admin, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 53,
+                                                columnNumber: 45
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 53,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/admin-setup",
+                                            element: /*#__PURE__*/ _jsxDEV(AdminSetup, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 54,
+                                                columnNumber: 51
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 54,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/privacy-policy",
+                                            element: /*#__PURE__*/ _jsxDEV(PrivacyPolicy, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 55,
+                                                columnNumber: 54
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 55,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/terms",
+                                            element: /*#__PURE__*/ _jsxDEV(Terms, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 56,
+                                                columnNumber: 45
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 56,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/shipping-policy",
+                                            element: /*#__PURE__*/ _jsxDEV(ShippingPolicy, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 57,
+                                                columnNumber: 55
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 57,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/returns",
+                                            element: /*#__PURE__*/ _jsxDEV(Returns, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 58,
+                                                columnNumber: 47
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 58,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "/size-fit",
+                                            element: /*#__PURE__*/ _jsxDEV(SizeFit, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 59,
+                                                columnNumber: 48
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 59,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ _jsxDEV(Route, {
+                                            path: "*",
+                                            element: /*#__PURE__*/ _jsxDEV(NotFound, {}, void 0, false, {
+                                                fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                                lineNumber: 60,
+                                                columnNumber: 40
+                                            }, void 0)
+                                        }, void 0, false, {
+                                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                            lineNumber: 60,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                    lineNumber: 42,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ _jsxDEV(Footer, {}, void 0, false, {
+                                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                                    lineNumber: 62,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                            lineNumber: 39,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                        lineNumber: 38,
+                        columnNumber: 9
+                    }, this)
+                }, void 0, false, {
+                    fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+                    lineNumber: 37,
+                    columnNumber: 7
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+            lineNumber: 34,
+            columnNumber: 5
+        }, this)
+    }, void 0, false, {
+        fileName: "C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx",
+        lineNumber: 33,
+        columnNumber: 3
+    }, this);
+_c = App;
+export default App;
+var _c;
+$RefreshReg$(_c, "App");
+
+
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+
+
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/Basit/Downloads/kalaa-main (1)/kalaa-main/src/App.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIkFwcC50c3giXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgUXVlcnlDbGllbnQsIFF1ZXJ5Q2xpZW50UHJvdmlkZXIgfSBmcm9tIFwiQHRhbnN0YWNrL3JlYWN0LXF1ZXJ5XCI7XG5pbXBvcnQgeyBCcm93c2VyUm91dGVyLCBSb3V0ZSwgUm91dGVzIH0gZnJvbSBcInJlYWN0LXJvdXRlci1kb21cIjtcbmltcG9ydCB7IFRvYXN0ZXIgYXMgU29ubmVyIH0gZnJvbSBcIkAvY29tcG9uZW50cy91aS9zb25uZXJcIjtcbmltcG9ydCB7IFRvYXN0ZXIgfSBmcm9tIFwiQC9jb21wb25lbnRzL3VpL3RvYXN0ZXJcIjtcbmltcG9ydCB7IFRvb2x0aXBQcm92aWRlciB9IGZyb20gXCJAL2NvbXBvbmVudHMvdWkvdG9vbHRpcFwiO1xuaW1wb3J0IHsgQ2FydFByb3ZpZGVyIH0gZnJvbSBcIkAvY29udGV4dC9DYXJ0Q29udGV4dFwiO1xuaW1wb3J0IHsgV2lzaGxpc3RQcm92aWRlciB9IGZyb20gXCJAL2NvbnRleHQvV2lzaGxpc3RDb250ZXh0XCI7XG5pbXBvcnQgTmF2YmFyIGZyb20gXCJAL2NvbXBvbmVudHMvTmF2YmFyXCI7XG5pbXBvcnQgRm9vdGVyIGZyb20gXCJAL2NvbXBvbmVudHMvRm9vdGVyXCI7XG5pbXBvcnQgQ2FydERyYXdlciBmcm9tIFwiQC9jb21wb25lbnRzL0NhcnREcmF3ZXJcIjtcbmltcG9ydCBJbmRleCBmcm9tIFwiLi9wYWdlcy9JbmRleFwiO1xuaW1wb3J0IFNob3AgZnJvbSBcIi4vcGFnZXMvU2hvcFwiO1xuaW1wb3J0IFByb2R1Y3REZXRhaWwgZnJvbSBcIi4vcGFnZXMvUHJvZHVjdERldGFpbFwiO1xuaW1wb3J0IEFib3V0IGZyb20gXCIuL3BhZ2VzL0Fib3V0XCI7XG5pbXBvcnQgUmV2aWV3cyBmcm9tIFwiLi9wYWdlcy9SZXZpZXdzXCI7XG5pbXBvcnQgQ29udGFjdCBmcm9tIFwiLi9wYWdlcy9Db250YWN0XCI7XG5pbXBvcnQgQ2hlY2tvdXQgZnJvbSBcIi4vcGFnZXMvQ2hlY2tvdXRcIjtcbmltcG9ydCBXaXNobGlzdCBmcm9tIFwiLi9wYWdlcy9XaXNobGlzdFwiO1xuaW1wb3J0IEF1dGggZnJvbSBcIi4vcGFnZXMvQXV0aFwiO1xuaW1wb3J0IFByb2ZpbGUgZnJvbSBcIi4vcGFnZXMvUHJvZmlsZVwiO1xuaW1wb3J0IEFkbWluIGZyb20gXCIuL3BhZ2VzL0FkbWluXCI7XG5pbXBvcnQgQWRtaW5TZXR1cCBmcm9tIFwiLi9wYWdlcy9BZG1pblNldHVwXCI7XG5pbXBvcnQgUHJpdmFjeVBvbGljeSBmcm9tIFwiLi9wYWdlcy9Qcml2YWN5UG9saWN5XCI7XG5pbXBvcnQgVGVybXMgZnJvbSBcIi4vcGFnZXMvVGVybXNcIjtcbmltcG9ydCBTaGlwcGluZ1BvbGljeSBmcm9tIFwiLi9wYWdlcy9TaGlwcGluZ1BvbGljeVwiO1xuaW1wb3J0IFJldHVybnMgZnJvbSBcIi4vcGFnZXMvUmV0dXJuc1wiO1xuaW1wb3J0IFNpemVGaXQgZnJvbSBcIi4vcGFnZXMvU2l6ZUZpdFwiO1xuaW1wb3J0IE5vdEZvdW5kIGZyb20gXCIuL3BhZ2VzL05vdEZvdW5kXCI7XG5cbmNvbnN0IHF1ZXJ5Q2xpZW50ID0gbmV3IFF1ZXJ5Q2xpZW50KCk7XG5cbmNvbnN0IEFwcCA9ICgpID0+IChcbiAgPFF1ZXJ5Q2xpZW50UHJvdmlkZXIgY2xpZW50PXtxdWVyeUNsaWVudH0+XG4gICAgPFRvb2x0aXBQcm92aWRlcj5cbiAgICAgIDxUb2FzdGVyIC8+XG4gICAgICA8U29ubmVyIC8+XG4gICAgICA8QnJvd3NlclJvdXRlcj5cbiAgICAgICAgPENhcnRQcm92aWRlcj5cbiAgICAgICAgICA8V2lzaGxpc3RQcm92aWRlcj5cbiAgICAgICAgICAgIDxOYXZiYXIgLz5cbiAgICAgICAgICAgIDxDYXJ0RHJhd2VyIC8+XG4gICAgICAgICAgICA8Um91dGVzPlxuICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9cIiBlbGVtZW50PXs8SW5kZXggLz59IC8+XG4gICAgICAgICAgICAgIDxSb3V0ZSBwYXRoPVwiL3Nob3BcIiBlbGVtZW50PXs8U2hvcCAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcHJvZHVjdC86aWRcIiBlbGVtZW50PXs8UHJvZHVjdERldGFpbCAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvYWJvdXRcIiBlbGVtZW50PXs8QWJvdXQgLz59IC8+XG4gICAgICAgICAgICAgIDxSb3V0ZSBwYXRoPVwiL3Jldmlld3NcIiBlbGVtZW50PXs8UmV2aWV3cyAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvY29udGFjdFwiIGVsZW1lbnQ9ezxDb250YWN0IC8+fSAvPlxuICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9jaGVja291dFwiIGVsZW1lbnQ9ezxDaGVja291dCAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvd2lzaGxpc3RcIiBlbGVtZW50PXs8V2lzaGxpc3QgLz59IC8+XG4gICAgICAgICAgICAgIDxSb3V0ZSBwYXRoPVwiL2F1dGhcIiBlbGVtZW50PXs8QXV0aCAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcHJvZmlsZVwiIGVsZW1lbnQ9ezxQcm9maWxlIC8+fSAvPlxuICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9hZG1pblwiIGVsZW1lbnQ9ezxBZG1pbiAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvYWRtaW4tc2V0dXBcIiBlbGVtZW50PXs8QWRtaW5TZXR1cCAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcHJpdmFjeS1wb2xpY3lcIiBlbGVtZW50PXs8UHJpdmFjeVBvbGljeSAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvdGVybXNcIiBlbGVtZW50PXs8VGVybXMgLz59IC8+XG4gICAgICAgICAgICAgIDxSb3V0ZSBwYXRoPVwiL3NoaXBwaW5nLXBvbGljeVwiIGVsZW1lbnQ9ezxTaGlwcGluZ1BvbGljeSAvPn0gLz5cbiAgICAgICAgICAgICAgPFJvdXRlIHBhdGg9XCIvcmV0dXJuc1wiIGVsZW1lbnQ9ezxSZXR1cm5zIC8+fSAvPlxuICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIi9zaXplLWZpdFwiIGVsZW1lbnQ9ezxTaXplRml0IC8+fSAvPlxuICAgICAgICAgICAgICA8Um91dGUgcGF0aD1cIipcIiBlbGVtZW50PXs8Tm90Rm91bmQgLz59IC8+XG4gICAgICAgICAgICA8L1JvdXRlcz5cbiAgICAgICAgICAgIDxGb290ZXIgLz5cbiAgICAgICAgICA8L1dpc2hsaXN0UHJvdmlkZXI+XG4gICAgICAgIDwvQ2FydFByb3ZpZGVyPlxuICAgICAgPC9Ccm93c2VyUm91dGVyPlxuICAgIDwvVG9vbHRpcFByb3ZpZGVyPlxuICA8L1F1ZXJ5Q2xpZW50UHJvdmlkZXI+XG4pO1xuXG5leHBvcnQgZGVmYXVsdCBBcHA7XG4iXSwibmFtZXMiOlsiUXVlcnlDbGllbnQiLCJRdWVyeUNsaWVudFByb3ZpZGVyIiwiQnJvd3NlclJvdXRlciIsIlJvdXRlIiwiUm91dGVzIiwiVG9hc3RlciIsIlNvbm5lciIsIlRvb2x0aXBQcm92aWRlciIsIkNhcnRQcm92aWRlciIsIldpc2hsaXN0UHJvdmlkZXIiLCJOYXZiYXIiLCJGb290ZXIiLCJDYXJ0RHJhd2VyIiwiSW5kZXgiLCJTaG9wIiwiUHJvZHVjdERldGFpbCIsIkFib3V0IiwiUmV2aWV3cyIsIkNvbnRhY3QiLCJDaGVja291dCIsIldpc2hsaXN0IiwiQXV0aCIsIlByb2ZpbGUiLCJBZG1pbiIsIkFkbWluU2V0dXAiLCJQcml2YWN5UG9saWN5IiwiVGVybXMiLCJTaGlwcGluZ1BvbGljeSIsIlJldHVybnMiLCJTaXplRml0IiwiTm90Rm91bmQiLCJxdWVyeUNsaWVudCIsIkFwcCIsImNsaWVudCIsInBhdGgiLCJlbGVtZW50Il0sIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7Ozs7Ozs7Ozs7OztBQUFBLFNBQVNBLFdBQVcsRUFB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

@@ -1,0 +1,132 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * KALAA — Atelier story design system.
+ * Warm, earthy, craft-led palette inspired by natural dyes:
+ * raw cloth (cream), indigo, ochre/gold, madder red and ink.
+ * All colors use oklch.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Jost", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Story-specific tokens */
+  --color-stage: var(--stage);
+  --color-stage-foreground: var(--stage-foreground);
+  --color-cloth: var(--cloth);
+  --color-indigo: var(--indigo);
+  --color-ochre: var(--ochre);
+  --color-madder: var(--madder);
+  --color-clay: var(--clay);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  --cloth: oklch(0.951 0.014 78);
+  --cloth-deep: oklch(0.902 0.022 74);
+  --ink: oklch(0.205 0.014 62);
+  --indigo: oklch(0.42 0.105 262);
+  --ochre: oklch(0.755 0.13 72);
+  --madder: oklch(0.505 0.16 30);
+  --clay: oklch(0.62 0.085 50);
+
+  --stage: oklch(0.16 0.012 60);
+  --stage-foreground: oklch(0.957 0.016 80);
+
+  --background: var(--cloth);
+  --foreground: var(--ink);
+  --card: oklch(0.985 0.008 80);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.985 0.008 80);
+  --popover-foreground: var(--ink);
+  --primary: var(--indigo);
+  --primary-foreground: oklch(0.97 0.014 80);
+  --secondary: var(--cloth-deep);
+  --secondary-foreground: var(--ink);
+  --muted: var(--cloth-deep);
+  --muted-foreground: oklch(0.46 0.02 62);
+  --accent: var(--ochre);
+  --accent-foreground: var(--ink);
+  --destructive: var(--madder);
+  --destructive-foreground: oklch(0.97 0.014 80);
+  --border: oklch(0.84 0.02 72);
+  --input: oklch(0.84 0.02 72);
+  --ring: var(--ochre);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  /* Subtle film grain overlay for the cinematic stage */
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
